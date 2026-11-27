@@ -6,6 +6,7 @@ import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 
@@ -21,12 +22,15 @@ public class ModWorldGen {
             );
 
     public static void initialize() {
+
         BiomeModifications.addFeature(
-                BiomeSelectors.foundInOverworld(),
+                BiomeSelectors.tag(BiomeTags.IS_FOREST),
                 GenerationStep.Decoration.VEGETAL_DECORATION,
                 GHOST_WELL_KEY
         );
 
-        CursedWells.LOGGER.info("Ghost well world generation registered!");
+        CursedWells.LOGGER.info(
+                "Ghost wells registered for forest biomes!"
+        );
     }
 }
