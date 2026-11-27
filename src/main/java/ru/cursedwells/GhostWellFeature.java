@@ -128,13 +128,17 @@ public class GhostWellFeature extends Feature<NoneFeatureConfiguration> {
                 Blocks.SOUL_LANTERN.defaultBlockState());
 
         // Подвесной фонарь внутри шахты.
-        set(level, origin, 0, 3, 0,
-                Blocks.IRON_CHAIN.defaultBlockState()
+set(
+        level, origin, 0, 3, 0,
+        Blocks.IRON_CHAIN.defaultBlockState()
+);
 
-        set(level, origin, 0, 2, 0,
-                Blocks.SOUL_LANTERN.defaultBlockState());
+set(
+        level, origin, 0, 2, 0,
+        Blocks.SOUL_LANTERN.defaultBlockState()
+);
 
-        return true;
+return true;
     }
 
     private void set(
