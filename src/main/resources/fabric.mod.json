@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cursed-wells",
+  "version": "${version}",
+  "name": "Cursed Wells",
+  "description": "A world of haunted wells and restless spirits.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.cursedwells.CursedWells"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
