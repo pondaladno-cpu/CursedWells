@@ -1,12 +1,5 @@
 
 {
-  "type": "minecraft:simple_block",
-  "config": {
-    "to_place": {
-      "type": "minecraft:simple_state_provider",
-      "state": {
-        "Name": "cursed-wells:ghost_well"
-      }
-    }
-  }
+  "type": "cursed-wells:ghost_well",
+  "config": {}
 }
