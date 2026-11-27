@@ -1,16 +1,1 @@
 
-{
-  "structures": [
-    {
-      "structure": "cursed-wells:ghost_well",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "minecraft:random_spread",
-    "salt": 19472831,
-    "spacing": 32,
-    "separation": 8,
-    "spread_type": "linear"
-  }
-}
