@@ -20,7 +20,7 @@ public class GhostWellFeature extends Feature<NoneFeatureConfiguration> {
             Blocks.POLISHED_DEEPSLATE.defaultBlockState();
 
     private static final BlockState SHAFT =
-            Blocks.COBBLED_DEEPSLATE_BRICKS.defaultBlockState();
+            Blocks.COBBLED_DEEPSLATE.defaultBlockState();
 
     public GhostWellFeature() {
         super(NoneFeatureConfiguration.CODEC);
@@ -129,7 +129,7 @@ public class GhostWellFeature extends Feature<NoneFeatureConfiguration> {
 
         // Подвесной фонарь внутри шахты.
         set(level, origin, 0, 3, 0,
-                Blocks.CHAIN.defaultBlockState());
+                Blocks.IRON_CHAIN.defaultBlockState()
 
         set(level, origin, 0, 2, 0,
                 Blocks.SOUL_LANTERN.defaultBlockState());
