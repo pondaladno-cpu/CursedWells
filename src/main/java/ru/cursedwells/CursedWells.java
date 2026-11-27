@@ -15,6 +15,7 @@ public class CursedWells implements ModInitializer {
     @Override
     public void onInitialize() {
         ModBlocks.initialize();
+        ModFeatures.initialize();
         ModWorldGen.initialize();
 
         LOGGER.info("CursedWells has awakened...");
